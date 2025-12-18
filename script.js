@@ -3,9 +3,9 @@ const scheduleData = [
     {
         date: "25 JANUARI",
         materials: [
-            {title: "Pengenalan Komunitas", desc: "Sesi perkenalan dan penjelasan program pembelajaran"},
-            {title: "Struktur Organisasi", desc: "Pembentukan struktur dan pembagian peran dalam komunitas"},
-            {title: "Roadmap 2026", desc: "Penjelasan detail rencana pembelajaran selama tahun 2026"}
+            {title: "Basic Arduino", desc: "Sesi perkenalan dan penjelasan Arduino"},
+            {title: "Nodemcu 1", desc: "Pengenalan Nodemcu "},
+            {title: "Nodemcu 2", desc: "Konsep lanjutan Nodemcu"}
         ],
         month: "JANUARI"
     },
@@ -1095,4 +1095,5 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(card);
     });
     
+
 });
