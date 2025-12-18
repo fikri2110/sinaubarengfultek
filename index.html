@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINAU BARENG FULTEK 2026</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-users me-2"></i>SINAU <span>BARENG FULTEK</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Galeri</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Jadwal Materi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Tentang</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Kontak</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#join-telegram">Join</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-title">SINAU BARENG FULTEK 2026</h1>
+                    <p class="hero-subtitle">Komunitas pembelajaran untuk meningkatkan keterampilan di bidang instrumentasi industri, pemrograman, jaringan, dan teknologi terkini. Mari belajar bersama untuk masa depan yang lebih baik!</p>
+                    <a href="#schedule" class="btn btn-custom btn-lg">Lihat Jadwal Materi <i class="fas fa-arrow-down ms-2"></i></a>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block">
+                    <div class="text-center">
+                        <i class="fas fa-graduation-cap" style="font-size: 10rem; opacity: 0.8;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">Galeri Komunitas</h2>
+                    <p class="lead">Momen-momen kegiatan pembelajaran dan kolaborasi di komunitas BELAJAR BARENG SINAU</p>
+                </div>
+            </div>
+            
+            <!-- Custom Slideshow Gallery -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="slideshow-container">
+                        <!-- Slides -->
+                        <div class="slides fade">
+                            <div class="number-text">1 / 5</div>
+                            <img src="images/slideshow/slide1.jpg" alt="Kegiatan Belajar Bersama 1" class="slideshow-img">
+                            <div class="caption-text">
+                                <h3>Hibah Training Kit Solar Panel</h3>
+                                <p>Sharing Solar Panel Kit SMK Pembangunan Cilegon</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slides fade">
+                            <div class="number-text">2 / 5</div>
+                            <img src="images/slideshow/slide2.jpg" alt="Workshop Pemrograman" class="slideshow-img">
+                            <div class="caption-text">
+                                <h3>Workshop SCADA & PLC GO TO CAMPUS</h3>
+                                <p>Training SCADA & PLC DI Institut Teknologi Sumatera (ITERA)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slides fade">
+                            <div class="number-text">3 / 5</div>
+                            <img src="images/slideshow/slide3.jpg" alt="Praktik SCADA" class="slideshow-img">
+                            <div class="caption-text">
+                                <h3>Praktik SCADA Wintr</h3>
+                                <p>Hands-on training sistem SCADA dan kontrol industri</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slides fade">
+                            <div class="number-text">4 / 5</div>
+                            <img src="images/slideshow/slide4.jpg" alt="Networking Session" class="slideshow-img">
+                            <div class="caption-text">
+                                <h3>Diskusi Jaringan Mikrotik</h3>
+                                <p>Sesi sharing pengetahuan tentang konfigurasi router Mikrotik</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slides fade">
+                            <div class="number-text">5 / 5</div>
+                            <img src="images/slideshow/slide5.jpg" alt="Proyek Teknologi" class="slideshow-img">
+                            <div class="caption-text">
+                                <h3>Industrial Automation Sharing</h3>
+                                <p>Implementasi SCADA & PLC </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Navigation buttons -->
+                        <a class="prev-slide" onclick="changeSlide(-1)">
+                            <i class="fas fa-chevron-left"></i>
+                        </a>
+                        <a class="next-slide" onclick="changeSlide(1)">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        
+                        <!-- Play/Pause button -->
+                        <div class="slideshow-controls">
+                            <button class="play-pause-btn" onclick="toggleSlideshow()">
+                                <i class="fas fa-pause" id="playPauseIcon"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Dots indicators -->
+                    <div class="dots-container">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Thumbnail Gallery -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h4 class="mb-3">Galeri Foto Lainnya</h4>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="gallery-thumbnail">
+                        <img src="images/gallery/thumb1.jpg" class="img-fluid rounded" alt="Diskusi Kelompok" onclick="openLightbox(this.src, 'Diskusi Kelompok')">
+                        <div class="thumbnail-caption">
+                            <p>Workshop PLTS SMK PC</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="gallery-thumbnail">
+                        <img src="images/gallery/thumb2.jpg" class="img-fluid rounded" alt="Praktik Elektronika" onclick="openLightbox(this.src, 'Praktik Elektronika')">
+                        <div class="thumbnail-caption">
+                            <p>Praktik PLTS </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="gallery-thumbnail">
+                        <img src="images/gallery/thumb3.jpg" class="img-fluid rounded" alt="IoT Workshop" onclick="openLightbox(this.src, 'IoT Workshop')">
+                        <div class="thumbnail-caption">
+                            <p>Instrumentasi Workshop</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="gallery-thumbnail">
+                        <img src="images/gallery/thumb4.jpg" class="img-fluid rounded" alt="Presentasi Projek" onclick="openLightbox(this.src, 'Presentasi Projek')">
+                        <div class="thumbnail-caption">
+                            <p>Integrated Farming</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">Jadwal Materi Pembelajaran 2026</h2>
+                    <p class="lead">Berikut adalah jadwal materi pembelajaran yang akan dilaksanakan sepanjang tahun 2026. Setiap pertemuan akan membahas tiga topik berbeda untuk memperluas pengetahuan dan keterampilan peserta.</p>
+                </div>
+            </div>
+            
+            <!-- Schedule Cards -->
+            <div class="row" id="schedule-container">
+                <!-- Schedule cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title">Tentang Komunitas</h2>
+                    <p class="mb-4"><strong>SINAU BARENG FULTEK </strong> adalah komunitas pembelajaran yang bertujuan untuk meningkatkan keterampilan teknis di berbagai bidang teknologi dan industri.</p>
+                    <p class="mb-4">Komunitas ini terbuka untuk siapa saja yang ingin belajar, berbagi pengetahuan, dan mengembangkan keterampilan praktis yang dibutuhkan di dunia kerja saat ini.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-check-circle text-success me-2"></i> Materi Praktis</h5>
+                            <p class="small">Materi pembelajaran dirancang untuk aplikasi langsung di dunia kerja.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-users text-primary me-2"></i> Kolaboratif</h5>
+                            <p class="small">Belajar bersama dengan sesama anggota komunitas untuk hasil maksimal.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Bidang Pembelajaran</h4>
+                            <div class="mb-3">
+                                <span class="badge-material">Instrumentasi Industri</span>
+                                <span class="badge-material">Pemrograman (Python, Java)</span>
+                                <span class="badge-material">SCADA & PLC</span>
+                                <span class="badge-material">Jaringan Mikrotik</span>
+                                <span class="badge-material">Keamanan Siber</span>
+                                <span class="badge-material">Teknologi Pertanian</span>
+                                <span class="badge-material">Desain PCB</span>
+                                <span class="badge-material">Kontrol PID</span>
+                                <span class="badge-material">OPC & MQTT</span>
+                                <span class="badge-material">PLC Fulmatic 7</span>
+                            </div>
+                            <p class="mb-0">Setiap bulan akan ada 3 topik pembelajaran yang saling terkait untuk memberikan pemahaman yang komprehensif.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Hubungi Kami</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow">
+                        <div class="card-body p-4 p-md-5">
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="name" class="form-label">Nama Lengkap</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subjek</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Pesan</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-custom">Kirim Pesan</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Join Telegram Group Section -->
+    <section id="join-telegram" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title">Bergabung dengan Grup Telegram</h2>
+                    <p class="mb-4">Bergabunglah dengan komunitas <strong>BELAJAR BARENG SINAU 2026</strong> di Telegram untuk mendapatkan informasi terbaru, materi pembelajaran, dan berinteraksi dengan sesama anggota.</p>
+                    
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5><i class="fab fa-telegram text-primary me-2"></i> Keuntungan Bergabung:</h5>
+                            <ul class="list-unstyled mt-3">
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Notifikasi jadwal pembelajaran</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Sharing materi dan resources</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Diskusi langsung dengan mentor</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Informasi event dan workshop</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Networking dengan anggota lain</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="alert alert-info">
+                        <h5><i class="fas fa-exclamation-circle me-2"></i>Syarat & Ketentuan:</h5>
+                        <p class="mb-1">Untuk bergabung ke grup Telegram, silakan:</p>
+                        <ol class="mb-0">
+                            <li>Isi form pendaftaran di samping</li>
+                            <li>Kirim data ke email: <strong>info.kebun.sinau@gmail.com</strong></li>
+                            <li>Tunggu konfirmasi dari admin (maksimal 2x24 jam)</li>
+                            <li>Setelah disetujui, Anda akan mendapatkan link invite grup</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="https://t.me/" target="_blank" class="btn btn-telegram btn-lg">
+                            <i class="fab fa-telegram me-2"></i> Kunjungi Channel Telegram
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-header bg-primary text-white">
+                            <h4 class="mb-0"><i class="fas fa-user-plus me-2"></i> Form Pendaftaran Grup Telegram</h4>
+                        </div>
+                        <div class="card-body p-4">
+                            <form id="telegramForm">
+                                <div class="mb-3">
+                                    <label for="nama" class="form-label">Nama Lengkap <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="nama" required 
+                                           placeholder="Masukkan nama lengkap Anda">
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="alamat" class="form-label">Alamat <span class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="alamat" rows="2" required 
+                                              placeholder="Masukkan alamat lengkap"></textarea>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="username" class="form-label">Username Telegram <span class="text-danger">*</span></label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">@</span>
+                                            <input type="text" class="form-control" id="username" required 
+                                                   placeholder="username">
+                                        </div>
+                                        <small class="text-muted">Tanpa @ di awal</small>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="noHp" class="form-label">No. HP <span class="text-danger">*</span></label>
+                                        <input type="tel" class="form-control" id="noHp" required 
+                                               placeholder="Contoh: 081234567890">
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="emailTelegram" class="form-label">Email <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="emailTelegram" required 
+                                           placeholder="email@anda.com">
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="status" class="form-label">Status <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="status" required>
+                                        <option value="" selected disabled>Pilih status Anda</option>
+                                        <option value="Pelajar/Mahasiswa">Pelajar/Mahasiswa</option>
+                                        <option value="Professional/Karyawan">Professional/Karyawan</option>
+                                        <option value="Wiraswasta/Pengusaha">Wiraswasta/Pengusaha</option>
+                                        <option value="Pencari Kerja">Pencari Kerja</option>
+                                        <option value="Lainnya">Lainnya</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="motivasi" class="form-label">Motivasi Bergabung</label>
+                                    <textarea class="form-control" id="motivasi" rows="3" 
+                                              placeholder="Ceritakan alasan Anda ingin bergabung dengan komunitas kami"></textarea>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="syaratKetentuan" required>
+                                        <label class="form-check-label" for="syaratKetentuan">
+                                            Saya setuju dengan <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">syarat dan ketentuan</a> yang berlaku
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-telegram-submit">
+                                        <i class="fas fa-paper-plane me-2"></i> Kirim Pendaftaran
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms and Conditions Modal -->
+    <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="termsModalLabel">
+                        <i class="fas fa-file-contract me-2"></i>Syarat & Ketentuan Bergabung
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h5>Ketentuan Umum:</h5>
+                    <ol>
+                        <li>Data yang diisi harus sesuai dengan identitas asli</li>
+                        <li>Username Telegram harus aktif dan dapat dihubungi</li>
+                        <li>Setiap anggota wajib menjaga etika dalam grup</li>
+                        <li>Tidak diperbolehkan spam atau promosi tanpa izin</li>
+                        <li>Materi yang dibagikan harus relevan dengan tujuan komunitas</li>
+                    </ol>
+                    
+                    <h5>Proses Pendaftaran:</h5>
+                    <ol>
+                        <li>Isi form pendaftaran dengan lengkap dan benar</li>
+                        <li>Data akan dikirim ke email: info.kebun.sinau@gmail.com</li>
+                        <li>Admin akan memverifikasi data dalam 2x24 jam</li>
+                        <li>Jika disetujui, link invite akan dikirim ke email/telegram</li>
+                        <li>Jika ditolak, admin akan memberikan alasan penolakan</li>
+                    </ol>
+                    
+                    <h5>Hak dan Kewajiban Anggota:</h5>
+                    <ul>
+                        <li>Berhak mendapatkan akses ke materi pembelajaran</li>
+                        <li>Berhak berpartisipasi dalam diskusi dan event</li>
+                        <li>Wajib menjaga kerahasiaan materi internal</li>
+                        <li>Wajib menghormati sesama anggota dan mentor</li>
+                        <li>Wajib mengikuti aturan grup yang berlaku</li>
+                    </ul>
+                    
+                    <div class="alert alert-warning mt-3">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <strong>Perhatian:</strong> Pendaftaran yang tidak lengkap atau mengandung informasi palsu akan ditolak.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="successModalLabel">
+                        <i class="fas fa-check-circle me-2"></i>Pendaftaran Berhasil!
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-paper-plane fa-4x text-success mb-3"></i>
+                        <h4>Data Anda Berhasil Dikirim</h4>
+                    </div>
+                    
+                    <p><strong>Langkah selanjutnya:</strong></p>
+                    <ol>
+                        <li>Data Anda telah dikirim ke <strong>info.kebun.sinau@gmail.com</strong></li>
+                        <li>Admin akan memverifikasi data Anda</li>
+                        <li>Anda akan mendapatkan konfirmasi via email dalam 2x24 jam</li>
+                        <li>Setelah disetujui, link invite grup akan dikirim ke email/telegram Anda</li>
+                    </ol>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i>
+                        Silakan cek email Anda secara berkala untuk mendapatkan konfirmasi.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Mengerti</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <div id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h4 class="footer-title">SINAU BARENG FULTEK</h4>
+                    <p>Komunitas pembelajaran untuk meningkatkan keterampilan teknis di berbagai bidang teknologi dan industri.</p>
+                    <div class="mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Tautan Cepat</h4>
+                    <div class="footer-links">
+                        <a href="#home">Beranda</a>
+                        <a href="#gallery">Galeri</a>
+                        <a href="#schedule">Jadwal Materi</a>
+                        <a href="#about">Tentang Kami</a>
+                        <a href="#contact">Kontak</a>
+                        <a href="#join-telegram">Join Telegram</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Informasi Kontak</h4>
+                    <div class="footer-links">
+                        <p><i class="fas fa-map-marker-alt me-2"></i> Serang, Indonesia</p>
+                        <p><i class="fas fa-envelope me-2"></i> info@eldikon.com</p>
+                        <p><i class="fas fa-phone me-2"></i> +62 812 9880770</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="copyright">
+                        &copy; SINAU BARENG FULTEK 2026
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
